@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/1udv_cwomyr81.js","/_next/static/chunks/0l7pgpoe0hmts.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[[["$","meta",null,{"httpEquiv":"refresh","content":"0;url=https://jobs.dover.com/arboraistudio"}],["$","div",null,{"className":"mx-auto max-w-2xl px-6 py-32 text-center","children":[["$","h1",null,{"className":"mb-4 text-3xl font-bold","children":"Careers at Arbor AI Studio"}],["$","a",null,{"href":"https://jobs.dover.com/arboraistudio","className":"underline","children":"View open roles on Dover"}]]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"fbTUJktLruRElATu8vpKa"}
+4:null
